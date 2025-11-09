@@ -1,0 +1,64 @@
+.quote-section {
+  padding: 80px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.quote-container {
+  max-width: 800px;
+  padding: 40px;
+  border: 2px solid var(--border-color);
+  position: relative;
+  background: rgba(199, 120, 221, 0.02);
+}
+
+.quote-mark {
+  position: absolute;
+  font-size: 60px;
+  color: var(--color-text-dark);
+  line-height: 1;
+  opacity: 0.3;
+}
+
+.quote-mark-left {
+  top: 10px;
+  left: 20px;
+}
+
+.quote-mark-right {
+  bottom: 10px;
+  right: 20px;
+}
+
+.quote-text {
+  font-size: 20px;
+  color: var(--color-white);
+  line-height: 1.6;
+  text-align: center;
+  margin: 20px 0;
+  font-style: normal;
+  position: relative;
+  z-index: 2;
+}
+
+.quote-author {
+  display: block;
+  text-align: right;
+  color: var(--color-text);
+  font-size: 16px;
+  margin-top: 20px;
+  font-style: normal;
+  border-top: 2px solid var(--border-color);
+  padding-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .quote-text {
+    font-size: 16px;
+  }
+  
+  .quote-container {
+    padding: 30px 20px;
+  }
+}
