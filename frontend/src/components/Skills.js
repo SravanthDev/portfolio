@@ -6,7 +6,7 @@ const Skills = () => {
     languages: ['JavaScript', 'Python', 'HTML', 'CSS', 'TypeScript (learning)'],
     frameworks: ['React', 'Node.js', 'Express', 'Flask'],
     databases: ['MongoDB', 'MySQL', 'Prisma ORM'],
-    tools: ['Git', 'VS Code', 'Postman', 'Linux'],
+    tools: ['Git', 'VS Code', 'Postman'],
     ai: ['AI Tools', 'Prompt Engineering', 'Machine Learning basics'],
     other: ['Tailwind CSS (learning)', 'Open Source Contribution', 'REST APIs']
   };
@@ -24,7 +24,7 @@ const Skills = () => {
               ))}
             </div>
           </div>
-          
+
           <div className="skill-category">
             <h3 className="category-title">Frameworks</h3>
             <div className="skills-list">
@@ -33,7 +33,7 @@ const Skills = () => {
               ))}
             </div>
           </div>
-          
+
           <div className="skill-category">
             <h3 className="category-title">Databases</h3>
             <div className="skills-list">
@@ -42,7 +42,7 @@ const Skills = () => {
               ))}
             </div>
           </div>
-          
+
           <div className="skill-category">
             <h3 className="category-title">Tools</h3>
             <div className="skills-list">
@@ -51,7 +51,7 @@ const Skills = () => {
               ))}
             </div>
           </div>
-          
+
           <div className="skill-category">
             <h3 className="category-title">AI & ML</h3>
             <div className="skills-list">
@@ -60,7 +60,7 @@ const Skills = () => {
               ))}
             </div>
           </div>
-          
+
           <div className="skill-category">
             <h3 className="category-title">Other</h3>
             <div className="skills-list">
@@ -70,7 +70,7 @@ const Skills = () => {
             </div>
           </div>
         </div>
-        
+
         <div className="skills-visual">
           <div className="dots-pattern dots-pattern-1"></div>
           <div className="geometric-shape-large"></div>
